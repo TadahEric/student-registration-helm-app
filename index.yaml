@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  app:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-02-19T20:28:48.908052934Z"
+    description: A Helm chart for Kubernetes
+    digest: 709e56a0f8a6a07f5c922ac1bbae6fced141bf7e590e6f4936079297231db094
+    name: app
+    type: application
+    urls:
+    - app-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-02-19T20:28:48.907297276Z"
